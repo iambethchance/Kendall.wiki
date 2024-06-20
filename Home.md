@@ -10,6 +10,7 @@ o	Example lab activities for ISCAM https://www.rossmanchance.com/iscam3/labs.htm
 o	zyBooks
 o	Watch recording of Robin Lock’s talk for the portion on ebooks (e.g., need to be searchable, need to be able to take notes, provide instant feedback) – I have a note that that discussion was about 1:05 but I think that was raw time, not time into the presentation, maybe about 2/3 of the way?
 o	Worth digging up my old online course? I could send you the senior project report on setting it up?
+- Add the links here for all the google docs we've been using?
 
 Masters tasks for now
 -	Read the attitudes articles?
